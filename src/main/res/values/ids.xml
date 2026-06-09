@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="edtName" type="id" />
+    <item name="txtSignIn" type="id" />
+    <item name="toolbar" type="id" />
+    <item name="edtMedicineName" type="id" />
+    <item name="edtDosage" type="id" />
+    <item name="edtDate" type="id" />
+    <item name="edtTime" type="id" />
+    <item name="btnSaveMedicine" type="id" />
+</resources>
